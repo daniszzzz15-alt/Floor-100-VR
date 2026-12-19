@@ -1,0 +1,41 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="Этаж -100"
+config/name_localized={
+"en": "Floor -100"
+}
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.4", "GL Compatibility")
+run/max_fps=72
+config/icon="res://icon.svg"
+
+[autoload]
+
+Data="*res://scripts/data.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+anti_aliasing/quality/msaa_3d=2
+environment/defaults/default_clear_color=Color(0.02, 0.02, 0.03, 1)
+
+[xr]
+
+openxr/enabled=false
+openxr/enabled.android=true
+openxr/foveation_level=2
+openxr/foveation_dynamic=true
+openxr/default_action_map="res://openxr_action_map.tres"
+shaders/enabled=true
