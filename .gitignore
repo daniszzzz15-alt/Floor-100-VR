@@ -1,10 +1,11 @@
-.godot/
 *.blend1
-__pycache__/
-*.pyc
-.import/
-export_presets.cfg.bak
 *.idsig
+*.pyc
+.godot/
+.import/
 .mono/
-android/build/
 /build/
+__pycache__/
+android/build/
+export_presets.cfg.bak
+releases/*unpatched*
